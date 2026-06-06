@@ -1,0 +1,56 @@
+# Slide 1: Title Slide
+- Title: Emotion-Aware Object Detection
+- Subtitle: Real-Time Applications based on Computer Vision
+- Course: ELC 2025-26
+- Name: Abhinav Kumar Singh
+- Roll No: 1024030440
+
+# Slide 2: Problem Statement
+- Goal: Extend traditional object detection to include emotional and social context.
+- Why?: Modern systems need to understand human interactions, not just locate bounding boxes.
+- Applications: Smart surveillance, retail analytics, human-computer interaction.
+
+# Slide 3: Proposed Solution
+- A unified, three-tier pipeline:
+  1. YOLOv8 (Ultralytics) for generalized object detection.
+  2. OpenCV Haar Cascades for rapid face localization.
+  3. Custom PyTorch Deep CNN for emotion classification.
+
+# Slide 4: Dataset Details
+- Dataset: FER2013 (Facial Expression Recognition 2013).
+- Scope: ~35,000 real-world, non-synthetic images.
+- Format: 48x48 pixel grayscale faces.
+- Classes (7): Angry, Disgust, Fear, Happy, Sad, Surprise, Neutral.
+
+# Slide 5: Custom Emotion CNN Architecture
+- Deep Convolutional Neural Network built in PyTorch.
+- 4 Convolutional blocks (64 -> 128 -> 256 -> 512 filters).
+- Residual connections to improve gradient flow.
+- Global Average Pooling (GAP) and Dropout for regularization.
+
+# Slide 6: Training Methodology
+- Optimization: Adam optimizer with weight decay.
+- Scheduler: ReduceLROnPlateau to fine-tune learning rate dynamically.
+- Regularization: Early stopping based on validation loss, Data Augmentation (flips, crops, rotations).
+- Loss Function: Cross-Entropy Loss.
+
+# Slide 7: The Unified Pipeline (Inference)
+- Step 1: Frame captured.
+- Step 2: YOLOv8 detects objects (cars, bags, etc.) -> Bounding Boxes.
+- Step 3: Haar Cascade isolates faces.
+- Step 4: ROI is preprocessed and passed to Emotion CNN -> Emotion Probabilities.
+- Step 5: Visual annotations (bounding boxes + probability bars) rendered via OpenCV.
+
+# Slide 8: Performance Evaluation
+- Metrics evaluated: Accuracy, Precision, Recall, F1-Score.
+- System generates Confusion Matrices to analyze misclassifications (e.g., distinguishing 'Sad' vs 'Neutral').
+- Code automatically calculates Macro and Weighted averages.
+
+# Slide 9: Demo & Results
+- [Placeholder for screenshots of demo.py output]
+- Real-time capability demonstrated through smooth video processing.
+- Multi-face and multi-object simultaneous tracking.
+
+# Slide 10: Conclusion & Future Scope
+- Conclusion: Successfully integrated deep learning vision models to create a context-aware system without relying on synthetic data.
+- Future Scope: Deploying on Edge Devices (Raspberry Pi) using quantization, or upgrading the face detector to MTCNN for extreme angles.

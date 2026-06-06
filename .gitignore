@@ -1,0 +1,12 @@
+# Large Data and Models
+code/data/*.npz
+code/models/*.pth
+
+# Video and Archive Files
+*.mp4
+*.zip
+
+# Python Cache
+__pycache__/
+*.py[cod]
+.pytest_cache/

@@ -1,0 +1,37 @@
+# Video Presentation Script
+**Duration:** ~2 Minutes
+**Topic:** Emotion-Aware Object Detection (ELC 2025-26)
+**Name:** Abhinav Kumar Singh
+**Roll No:** 1024030440
+
+---
+
+**[0:00 - 0:15] Introduction (Visuals: Title slide with name Abhinav Kumar Singh and roll no 1024030440, then quick montage of system detecting emotions)**
+"Hello everyone. For my ELC Computer Vision project, I chose Problem Statement 
+2: Emotion-Aware Object Detection. Traditional object detection systems can tell us 'what' is in a scene, but they fail to capture the human context. 
+My system bridges this gap by identifying objects and simultaneously interpreting human emotions in real-time."
+
+**[0:15 - 0:45] System Architecture (Visuals: Block diagram of YOLOv8 + Haar Cascade + Custom CNN)**
+"The architecture consists of three integrated components.
+First, I use the YOLOv8 Nano model for high-speed, general object detection.
+Second, for the human element, I utilize OpenCV's Haar Cascades to accurately detect facial bounding boxes.
+Finally, those faces are passed into a custom Deep Convolutional Neural Network that I built and trained from scratch using PyTorch. 
+This CNN is optimized for 48x48 grayscale images and classifies faces into 7 core emotions, including Happy, Sad, Angry, and Neutral."
+
+**[0:45 - 1:10] Dataset & Training (Visuals: FER2013 sample images, Training loss/accuracy curves)**
+"The emotion model was trained on the real-world FER2013 dataset, which contains over 30,000 diverse facial images. 
+There was no synthetic data used. To ensure robustness, I implemented data augmentation techniques like random rotations and flips. 
+During training, I utilized learning rate scheduling and early stopping, achieving competitive accuracy with minimal overfitting."
+
+**[1:10 - 1:40] Demonstration (Visuals: Output of `demo.py` showing live video inference with bounding boxes and emotion probabilities)**
+"Let's look at the system in action. As you can see in this video demo, the pipeline processes frames seamlessly. 
+It draws green bounding boxes around recognized objects, and dynamically colored boxes around human faces. 
+Next to each face, it outputs the dominant emotion and a probability bar chart. 
+It successfully handles multiple people and changing expressions without dropping significant frame rate."
+
+**[1:40 - 2:00] Conclusion & Metrics (Visuals: Confusion matrix, Precision/Recall charts, closing slide)**
+"Performance evaluation on the test set yielded strong precision and recall metrics across the emotion classes, 
+which are documented in my full report. 
+By combining lightweight object detection with specialized emotion classification, 
+this project demonstrates a scalable, real-world AI solution applicable to smart surveillance and human-computer interaction. 
+Thank you."
