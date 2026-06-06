@@ -1,9 +1,9 @@
 {
-  "best_val_acc": 25.66174421844525,
-  "test_acc": 25.35525215937587,
-  "test_loss": 1.7944093291956789,
-  "total_epochs": 1,
-  "total_time_minutes": 0.4885616660118103,
+  "best_val_acc": 62.078573418779605,
+  "test_acc": 63.30454165505712,
+  "test_loss": 0.963352740076665,
+  "total_epochs": 25,
+  "total_time_minutes": 11.734732353687287,
   "model_params": 9575623,
   "device": "cuda"
 }

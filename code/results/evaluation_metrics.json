@@ -1,59 +1,59 @@
 {
-  "accuracy": 25.35525215937587,
+  "accuracy": 63.30454165505712,
   "per_class": {
     "Angry": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1_score": 0.0,
+      "precision": 0.5324675324675324,
+      "recall": 0.5845213849287169,
+      "f1_score": 0.5572815533980583,
       "support": 491
     },
     "Disgust": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1_score": 0.0,
+      "precision": 1.0,
+      "recall": 0.01818181818181818,
+      "f1_score": 0.03571428571428571,
       "support": 55
     },
     "Fear": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1_score": 0.0,
+      "precision": 0.53125,
+      "recall": 0.19318181818181818,
+      "f1_score": 0.2833333333333333,
       "support": 528
     },
     "Happy": {
-      "precision": 0.2512453300124533,
-      "recall": 0.9180887372013652,
-      "f1_score": 0.3945245661207529,
+      "precision": 0.8428417653390743,
+      "recall": 0.8907849829351536,
+      "f1_score": 0.8661504424778761,
       "support": 879
     },
     "Sad": {
-      "precision": 0.27320954907161804,
-      "recall": 0.1734006734006734,
-      "f1_score": 0.2121524201853759,
+      "precision": 0.4815950920245399,
+      "recall": 0.5286195286195287,
+      "f1_score": 0.5040128410914928,
       "support": 594
     },
     "Surprise": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1_score": 0.0,
+      "precision": 0.6936170212765957,
+      "recall": 0.7836538461538461,
+      "f1_score": 0.7358916478555305,
       "support": 416
     },
     "Neutral": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1_score": 0.0,
+      "precision": 0.5694789081885856,
+      "recall": 0.7332268370607029,
+      "f1_score": 0.6410614525139665,
       "support": 626
     }
   },
   "macro_avg": {
-    "precision": 0.07492212558343876,
-    "recall": 0.1559270586574341,
-    "f1-score": 0.08666814090087553,
+    "precision": 0.6644643313280468,
+    "recall": 0.5331671737230835,
+    "f1-score": 0.5176350794835062,
     "support": 3589.0
   },
   "weighted_avg": {
-    "precision": 0.10675149546656104,
-    "recall": 0.2535525215937587,
-    "f1-score": 0.1317374285902076,
+    "precision": 0.6321831797755084,
+    "recall": 0.6330454165505712,
+    "f1-score": 0.6111325688940585,
     "support": 3589.0
   }
 }
