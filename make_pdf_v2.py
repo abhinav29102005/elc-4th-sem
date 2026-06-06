@@ -1,6 +1,15 @@
 import os
 from fpdf import FPDF
 
+# ==========================================
+# CONFIGURATION - EDIT YOUR DETAILS HERE
+# ==========================================
+STUDENT_NAME = "abhinav"
+ROLL_NUMBER = "1024030440"
+COURSE_NAME = "ELC 2025-26"
+PROJECT_TITLE = "Emotion-Aware\nObject Detection"
+# ==========================================
+
 # Paths
 BG_IMG = "/home/bigboyaks/.gemini/antigravity/brain/54ba213e-fd69-4a75-aa35-9cd3baaeec56/ppt_background_1780768149934.png"
 COVER_IMG = "/home/bigboyaks/.gemini/antigravity/brain/54ba213e-fd69-4a75-aa35-9cd3baaeec56/emotion_ai_cover_1780768162828.png"
@@ -37,7 +46,7 @@ class RichPresentationPDF(FPDF):
         self.set_y(195)
         self.set_font("helvetica", "I", 10)
         self.set_text_color(180, 180, 180)
-        self.cell(0, 10, f"Abhinav Kumar Singh (1024030440)  |  Slide {page_no}", align="R")
+        self.cell(0, 10, f"{STUDENT_NAME} ({ROLL_NUMBER})  |  Slide {page_no}", align="R")
 
     def draw_bullets(self, bullets, x=15, y=None, width=267, line_height=8):
         if y is not None:
@@ -63,7 +72,7 @@ def create_rich_presentation():
     pdf.set_x(15)
     pdf.set_font("helvetica", "B", 36)
     pdf.set_text_color(0, 204, 255) # Cyan
-    pdf.multi_cell(140, 15, "Emotion-Aware\nObject Detection")
+    pdf.multi_cell(140, 15, PROJECT_TITLE)
     
     pdf.set_y(95)
     pdf.set_x(15)
@@ -75,7 +84,7 @@ def create_rich_presentation():
     pdf.set_x(15)
     pdf.set_font("helvetica", "I", 16)
     pdf.set_text_color(200, 200, 200)
-    pdf.multi_cell(140, 8, "Course: ELC 2025-26\nSubmitted by:\nAbhinav Kumar Singh\nRoll No: 1024030440")
+    pdf.multi_cell(140, 8, f"Course: {COURSE_NAME}\nSubmitted by:\n{STUDENT_NAME}\nRoll No: {ROLL_NUMBER}")
     
     # Right side: Cover Image
     if os.path.exists(COVER_IMG):

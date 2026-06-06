@@ -2,8 +2,8 @@
 - Title: Emotion-Aware Object Detection
 - Subtitle: Real-Time Applications based on Computer Vision
 - Course: ELC 2025-26
-- Name: Abhinav Kumar Singh
-- Roll No: 1024030440
+- Name: Sukhansh Mittal
+- Roll No: 1024030318
 
 # Slide 2: Problem Statement
 - Goal: Extend traditional object detection to include emotional and social context.

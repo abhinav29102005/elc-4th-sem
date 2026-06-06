@@ -2,7 +2,7 @@
 ### ELC Activity 2025-26: Computer Vision Report
 
 **Problem Statement Chosen:** 2. Emotion-Aware Object Detection
-**Submitted By:** Abhinav Kumar Singh / 1024030440
+**Submitted By:** Sukhansh Mittal / 1024030318
 
 ---
 
